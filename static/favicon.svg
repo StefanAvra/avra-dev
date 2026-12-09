@@ -6,10 +6,10 @@
 			dominant-baseline: central;
 			text-anchor: middle;
 		}
-		.symbol { fill: #ff6f00; }
+		.symbol { fill: #3b5cf6; }
 		rect { fill: #fff}
 		@media (prefers-color-scheme: dark) {
-			.symbol { fill: #33cc66; }
+			.symbol { fill: #f386a1; }
 			rect { fill: #000}
 		}
 	</style>

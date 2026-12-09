@@ -69,9 +69,9 @@
 		margin: 0 0 1.25em 0;
 	}
 
-	/* LINKS — accent underline; light end uses --color-orange for AA on the pale bg */
+	/* LINKS — accent underline; both ends of the accent are AA on their bg */
 	.prose :global(a:not(.heading-anchor)) {
-		color: light-dark(var(--color-orange), var(--accent-dark));
+		color: var(--color-accent);
 		text-decoration: underline;
 		text-decoration-thickness: 1px;
 		text-decoration-color: color-mix(in oklab, currentColor 40%, transparent);

@@ -45,8 +45,8 @@
 :root {
 	/* Plain :root, not @theme — these are the raw ends of --color-accent, not
 	   utility colors, and authored CSS is always emitted. */
-	--accent-light: #ff6f00;
-	--accent-dark: #33cc66;
+	--accent-light: #3b5cf6;
+	--accent-dark: #f386a1;
 
 	/* Shiki css-variables theme (see vite.config.ts), mapped onto the palette */
 	--shiki-foreground: var(--color-fg);
@@ -63,7 +63,7 @@
 
 	font-family: var(--font-mono);
 	color-scheme: light dark;
-	color: #ff6f00;
+	color: var(--accent-light);
 }
 
 /* The toggle's override (data-theme is set in app.html and +layout.svelte). It has

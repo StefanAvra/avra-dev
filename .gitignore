@@ -24,3 +24,8 @@ vite.config.ts.timestamp-*
 .claude/settings.local.json
 
 drafts
+
+# locally installed agent skills
+.agents/
+.claude/skills/
+skills-lock.json
